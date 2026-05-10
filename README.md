@@ -76,7 +76,7 @@ fpga_convolutional_encoder_portfolio
 ├── waveforms
 │   └── waveform_result.png
 ├── images
-│   └── encoder_block_diagram.png
+│   └── encoder_block_diagram.PNG
 └── docs
     └── project_report.pdf
 ```
@@ -106,7 +106,7 @@ The Vivado behavioral simulation verified that the encoder output matched the ex
 
 ## System Block Diagram
 
-![Convolutional Encoder Block Diagram](images/encoder_block_diagram.png)
+![Convolutional Encoder Block Diagram](images/encoder_block_diagram.PNG)
 
 ## Project Report
 
